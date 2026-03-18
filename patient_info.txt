@@ -1,5 +1,5 @@
 Patient: Jane Doe
 Age: 45
-Blood pressure: 118/76 mmHg
+Blood pressure: 119/76 mmHg
 HR: 72bpm
 Notes: Regular checkup
